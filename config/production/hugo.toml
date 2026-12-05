@@ -45,7 +45,6 @@ disableKinds = ["taxonomy", "section"]
 
 [Params.social]
   instagram = "https://www.instagram.com/hsnu_itrs/"
-  discord = "https://discord.com/invite/fwSwZtFgzH"
   facebook = "https://www.facebook.com/HSNU.ITRS.infinite"
   github = "https://github.com/itrstw/"
   linktree = "https://linktr.ee/hsnu_itrs"

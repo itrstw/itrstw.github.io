@@ -3,7 +3,6 @@ style: "style1 orient-left content-align-left image-position-right fullscreen on
 title : "ITRS - 附中工研"
 subtitle: |
     <a target="_blank" href="https://www.instagram.com/hsnu_itrs" class="icon brands style2 fa-instagram" aria-label="Instagram"><span class="label">Instagram</span></a>
-    <a target="_blank" href="https://discord.com/invite/fwSwZtFgzH" class="icon brands style2 fa-discord" aria-label="Discord"><span class="label">Discord</span></a>
     <a target="_blank" href="https://www.facebook.com/HSNU.ITRS.infinite" class="icon brands style2 fa-facebook" aria-label="Facebook"><span class="label">Facebook</span></a>
     <a target="_blank" href="https://github.com/itrstw/" class="icon brands style2 fa-github" aria-label="Github"><span class="label">Github</span></a>
     <a target="_blank" href="https://linktr.ee/hsnu_itrs" class="icon style2 fa-tree" aria-label="Linktree"><span class="label">Linktree</span></a>
@@ -17,8 +16,6 @@ button:
   #link_next : "#ig"
   #label_ig : "活動IG"
   #link_ig : "https://www.instagram.com/hsnu_itrs"
-  label_ig : "高一新生專屬！填表領小禮物！🎉 " 
-  link_ig : "https://forms.gle/sbW9pE8RNaTq66R77"
 image :
   orig: "images/banner8.webp"
   low: "images/banner8-low.webp"
